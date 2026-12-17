@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Catalogue Export for Sourcewiz",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Catalogue Export for Sourcewiz"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "start.js"
+  },
+  "description": "Export your authorized Sourcewiz product catalogue to Excel with image links, live progress and saved checkpoints.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
